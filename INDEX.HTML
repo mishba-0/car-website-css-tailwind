@@ -1,0 +1,487 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="stylesheet" href="style.css">
+  <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+  <link href="https://cdn.jsdelivr.net/npm/flowbite@4.0.1/dist/flowbite.min.css" rel="stylesheet" />
+
+  <title>Car Website</title>
+</head>
+
+<body bgcolor="black">
+  <!-- navbar section -->
+
+  <nav class="bg-black fixed w-full z-20 top-0 start-0 border-b border-default border-b-gray-600">
+    <div class="max-w-screen-xl flex flex-wrap items-center justify-between mx-auto p-0">
+      <a href="https://flowbite.com/" class="flex items-center space-x-3 rtl:space-x-reverse">
+        <img src=".//images/car.png" class="h-17" alt="Flowbite Logo" />
+        <span class="self-center text-xl text-white font-semibold whitespace-nowrap">DriveNova</span>
+      </a>
+      <button data-collapse-toggle="navbar-default" type="button"
+        class="inline-flex items-center p-2 w-10 h-10 justify-center text-sm text-white rounded-base md:hidden hover:bg-neutral-secondary-soft hover:text-orange-400 focus:outline-none focus:ring-2 focus:ring-neutral-tertiary"
+        aria-controls="navbar-default" aria-expanded="false">
+        <span class="sr-only">Open main menu</span>
+        <svg class="w-6 h-6" aria-hidden="true" xmlns="http://www.w3.org/2000/svg" width="24" height="24" fill="none"
+          viewBox="0 0 24 24">
+          <path stroke="currentColor" stroke-linecap="round" stroke-width="2" d="M5 7h14M5 12h14M5 17h14" />
+        </svg>
+      </button>
+      <div class="hidden w-full md:block md:w-auto" id="navbar-default">
+        <ul
+          class="font-medium flex flex-col p-4 md:p-0 mt-4 border border-default rounded-base bg-neutral-secondary-soft md:flex-row md:space-x-8 rtl:space-x-reverse md:mt-0 md:border-0 md:bg-neutral-primary">
+          <li>
+            <a href="#Home"
+              class="block py-2 px-3 text-orange-400 bg-brand rounded md:bg-transparent md:text-fg-brand md:p-0"
+              aria-current="page">Home</a>
+          </li>
+          <li>
+            <a href="#About"
+              class="block py-2 px-3 text-white rounded hover:bg-neutral-tertiary md:hover:bg-transparent md:border-0
+               md:hover:text-fg-brand md:p-0 md:dark:hover:bg-transparent">About</a>
+          </li>
+          <li>
+            <a href="#Popular "
+              class="block py-2 px-3 text-white rounded hover:bg-neutral-tertiary md:hover:bg-transparent md:border-
+              0 md:hover:text-fg-brand md:p-0 md:dark:hover:bg-transparent">Popular</a>
+          </li>
+          <li>
+            <a href="#Feature"
+              class="block py-2 px-3 text-white rounded hover:bg-neutral-tertiary
+               md:hover:bg-transparent md:border-0 md:hover:text-fg-brand md:p-0 md:dark:hover:bg-transparent">Feature</a>
+          </li>
+          <li>
+            <a href="#Contact"
+              class="block py-2 px-3 text-white rounded hover:bg-neutral-tertiary 
+              md:hover:bg-transparent md:border-0 md:hover:text-fg-brand md:p-0 md:dark:hover:bg-transparent">Contact</a>
+          </li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+  <br>
+
+  <!-- hero section -->
+  <section class="text-gray-600 body-font " id="Home">
+    <div class="container mx-auto flex px-5 py-24 items-center justify-center flex-col">
+      <div class="text-center lg:w-2/3 w-full">
+        <h1 class="title-font sm:text-5xl text-5xl mb-4 font-medium text-white">Choose The Best Car</h1>
+        <h2 class="head2">Porsche Mission E</h2>
+        <p class="mb-8 leading-relaxed text-gray-300">⚡ Electric Car · Future of Performance</p>
+      </div>
+      <img
+        class="lg:w-2/6 md:w-3/6 w-5/6 mb-10 object-cover object-center rounded  drop-shadow-[0_20px_50px_rgba(252,63,49,0.35)]  transition-transform duration-800 hover:scale-105 hover:translate-y-1 pic"
+        alt="hero" src=".//images/image-removebg-preview (7).png">
+    </div>
+  </section>
+
+  <!-- cards section -->
+
+  <section class="text-gray-300 body-font card">
+    <div class="container px-3 py-10 mx-auto">
+      <div class="flex flex-wrap -m-4 text-center">
+        <div class="p-4 md:w-1/4 sm:w-1/2 w-200">
+          <div class="border-2 border-gray-900 py-6 rounded-lg backdrop-blur-sm hover:-translate-y-1 hover:border-orange-600
+                       transition-all duration-600">
+            <svg fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+              class="text-orange-600 w-12 h-12 mb-3 inline-block" viewBox="0 0 24 24">
+              <path d="M8 17l4 4 4-4m-4-5v9"></path>
+              <path d="M20.88 18.09A5 5 0 0018 9h-1.26A8 8 0 103 16.29"></path>
+            </svg>
+            <h2 class="title-font font-medium text-3xl text-white">2.7K</h2>
+            <p class="leading-relaxed">Downloads</p>
+          </div>
+        </div>
+        <div class="p-4 md:w-1/4 sm:w-1/2 w-200">
+          <div class="border-2 border-gray-900 px-4 py-6 rounded-lg backdrop-blur-sm hover:-translate-y-1 hover:border-orange-600
+                       transition-all duration-600">
+            <svg fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+              class="text-orange-600 w-12 h-12 mb-3 inline-block" viewBox="0 0 24 24">
+              <path d="M17 21v-2a4 4 0 00-4-4H5a4 4 0 00-4 4v2"></path>
+              <circle cx="9" cy="7" r="4"></circle>
+              <path d="M23 21v-2a4 4 0 00-3-3.87m-4-12a4 4 0 010 7.75"></path>
+            </svg>
+            <h2 class="title-font font-medium text-3xl text-white">1.3K</h2>
+            <p class="leading-relaxed">Users</p>
+          </div>
+        </div>
+        <div class="p-4 md:w-1/4 sm:w-1/2 w-200">
+          <div class="border-2 border-gray-900 px-4 py-6 rounded-lg backdrop-blur-sm hover:-translate-y-1 hover:border-orange-600
+                       transition-all duration-600">
+            <svg fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+              class="text-orange-600 w-12 h-12 mb-3 inline-block" viewBox="0 0 24 24">
+              <path d="M3 18v-6a9 9 0 0118 0v6"></path>
+              <path
+                d="M21 19a2 2 0 01-2 2h-1a2 2 0 01-2-2v-3a2 2 0 012-2h3zM3 19a2 2 0 002 2h1a2 2 0 002-2v-3a2 2 0 00-2-2H3z">
+              </path>
+            </svg>
+            <h2 class="title-font font-medium text-3xl text-white">74</h2>
+            <p class="leading-relaxed">Files</p>
+          </div>
+        </div>
+        <div class="p-4 md:w-1/4 sm:w-1/2 w-200">
+          <div class="border-2 border-gray-900 px-4 py-6 rounded-lg backdrop-blur-sm hover:-translate-y-1 hover:border-orange-600
+                       transition-all duration-600">
+            <svg fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+              class="text-orange-600 w-12 h-12 mb-3 inline-block" viewBox="0 0 24 24">
+              <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"></path>
+            </svg>
+            <h2 class="title-font font-medium text-3xl text-white">46</h2>
+            <p class="leading-relaxed">Places</p>
+          </div>
+        </div>
+      </div>
+      <br><br>
+      <div class="flex justify-center">
+        <button class="inline-flex text-white bg-orange-600 border-orange-600 py-2 px-6 focus:outline-none hover:bg-black  rounded text-lg started  shadow-[0_10px_30px_rgba(252,63,49,0.45)]
+                   hover:bg-transparent hover:text-[#ee6910]
+                   transition-all duration-300">Get started</button>
+        <button
+          class="ml-4 inline-flex text-white bg-gray-900  border-0 py-3 px-6 focus:outline-none hover:bg-white rounded text-lg Explore">Explore</button>
+      </div>
+    </div>
+  </section>
+  <!-- about section -->
+  <section class="text-gray-600 body-font overflow-hidden border-gray-900 about" id="About">
+    <div class="container px-5 py-24 mx-auto  ">
+      <div class="lg:w-4/5 mx-auto flex flex-wrap px-3 py-10 border-1 border-gray-700 about1">
+        <img alt="ecommerce"
+        src=".//images/car2.webp" class="lg:w-1/2 w-280 lg:h-auto h-64 object-cover object-center rounded  transition-transform duration-800 hover:scale-105 hover:translate-y-1 cursor-poorange-600">
+       
+        <div class="lg:w-1/2 w-200 lg:pl-10 lg:py-6 mt-6  lg:mt-0">
+          <h2 class="text-sm title-font text-orange-500 tracking-widest">BRAND NAME</h2>
+          <h1 class="text-white text-3xl title-font font-medium mb-1">The Catcher in the Ride</h1>
+          <div class="flex mb-4">
+            <span class="flex items-center">
+              <svg fill="currentColor" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"
+                stroke-width="2" class="w-4 h-4 text-orange-600" viewBox="0 0 24 24">
+                <path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z">
+                </path>
+              </svg>
+              <svg fill="currentColor" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"
+                stroke-width="2" class="w-4 h-4 text-orange-600" viewBox="0 0 24 24">
+                <path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z">
+                </path>
+              </svg>
+              <svg fill="currentColor" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"
+                stroke-width="2" class="w-4 h-4 text-orange-600" viewBox="0 0 24 24">
+                <path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z">
+                </path>
+              </svg>
+              <svg fill="currentColor" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"
+                stroke-width="2" class="w-4 h-4 text-orange-600" viewBox="0 0 24 24">
+                <path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z">
+                </path>
+              </svg>
+              <svg fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                class="w-4 h-4 text-orange-600" viewBox="0 0 24 24">
+                <path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z">
+                </path>
+              </svg>
+              <span class="text-gray-400 ml-3">4 Reviews</span>
+            </span>
+            <span class="flex ml-3 pl-3 py-2 border-l-2 border-gray-600 space-x-2s">
+              <a class="text-gray-500">
+                <svg fill="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" class="w-5 h-5"
+                  viewBox="0 0 24 24">
+                  <path d="M18 2h-3a5 5 0 00-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 011-1h3z"></path>
+                </svg>
+              </a>
+              <a class="text-gray-500">
+                <svg fill="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" class="w-5 h-5"
+                  viewBox="0 0 24 24">
+                  <path
+                    d="M23 3a10.9 10.9 0 01-3.14 1.53 4.48 4.48 0 00-7.86 3v1A10.66 10.66 0 013 4s-4 9 5 13a11.64 11.64 0 01-7 2c9 5 20 0 20-11.5a4.5 4.5 0 00-.08-.83A7.72 7.72 0 0023 3z">
+                  </path>
+                </svg>
+              </a>
+              <a class="text-gray-500">
+                <svg fill="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" class="w-5 h-5"
+                  viewBox="0 0 24 24">
+                  <path
+                    d="M21 11.5a8.38 8.38 0 01-.9 3.8 8.5 8.5 0 01-7.6 4.7 8.38 8.38 0 01-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 01-.9-3.8 8.5 8.5 0 014.7-7.6 8.38 8.38 0 013.8-.9h.5a8.48 8.48 0 018 8v.5z">
+                  </path>
+                </svg>
+              </a>
+            </span>
+          </div>
+          <p class="leading-relaxed text-gray-400">Sleek lines, immersive ambient lighting and a futuristic cockpit
+            bring you a driving experience that feels like tomorrow. Stay connected, comfortable and in control with
+            intelligent systems designed around you.</p>
+          <div class="flex mt-6 items-center pb-5 border-b-2 border-gray-100 mb-5">
+            <div class="flex">
+              <span class="mr-3 text-gray-300">Color</span>
+              <button class="border-2 border-gray-300 rounded-full w-6 h-6 focus:outline-none"></button>
+              <button
+                class="border-2 border-gray-300 ml-1 bg-gray-700 rounded-full w-6 h-6 focus:outline-none"></button>
+              <button
+                class="border-2 border-gray-300 ml-1 bg-orange-600 rounded-full w-6 h-6 focus:outline-none"></button>
+            </div>
+            <div class="flex ml-6 items-center">
+              <span class="mr-3 text-white">Varient</span>
+              <div class="relative">
+                <select
+                  class="rounded border bg-black text-white appearance-none border-gray-300 py-2 focus:outline-none focus:ring-2 focus:ring-orange-600 focus:border-orange-600 text-base pl-3 pr-10">
+                  <option>Stansard</option>
+                  <option>Sport</option>
+                  <option>Perfomance</option>
+                  <option>Track</option>
+                </select>
+                <span
+                  class="absolute right-0 top-0 h-full w-10 text-center text-gray-500 pointer-events-none flex items-center justify-center">
+                  <svg fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                    class="w-4 h-4" viewBox="0 0 24 24">
+                    <path d="M6 9l6 6 6-6"></path>
+                  </svg>
+                </span>
+              </div>
+            </div>
+          </div>
+          <div class="flex">
+            <span class="title-font font-medium text-2xl text-white">$58,000.00</span>
+            <button
+              class="flex ml-auto text-white bg-orange-600 border-0 py-2 px-6 focus:outline-none hover:bg-gray-500 rounded  transition-transform duration-500 hover:scale-90 hover:translate-y-1 buy">Buy
+              Now</button>
+            <button
+              class="rounded-full w-10 h-10 bg-gray-500 p-0 border-0 inline-flex items-center justify-center hover:text-orange-600 ml-4 hard ">
+              <svg fill="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" class="w-5 h-5"
+                viewBox="0 0 24 24">
+                <path
+                  d="M20.84 4.61a5.5 5.5 0 00-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 00-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 000-7.78z">
+                </path>
+              </svg>
+            </button>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+  <!-- popular section -->
+  <section class="text-gray-600 body-font card2" id="Popular">
+    <div class="container px-3 py-17 mx-auto">
+      <div class="flex flex-wrap w-full mb-20">
+        <div class="lg:w-1/2 w-200 mb-6 lg:mb-0">
+          <h1 class="sm:text-4xl text-4xl font-medium  title-font mb-2 text-gray-100">Discover The Most Popular Rides
+          </h1>
+          <div class="h-1 w-20 bg-orange-600 rounded"></div>
+        </div>
+        <p class="lg:w-1/2 w-200 leading-relaxed text-gray-400">From sleek city cruisers to track-ready beasts, find the
+          perfect car that matches your style, performance needs and budget — all in one place.</p>
+      </div>
+
+      <div class="flex flex-wrap -m-4 ">
+        <div class="xl:w-1/4 md:w-1/2 p-4 ">
+          <div class="bg-gray-900 border-1 border-gray-600 p-6  backdrop-blur-sm hover:-translate-y-1 hover:border-red-500
+                       transition-all duration-300 rounded-lg card1">
+            <img
+              class="h-40 rounded w-full object-cover object-center mb-6  transition-transform duration-800 hover:scale-105 hover:translate-y-1 "
+              src=".//images/car4.jpg" alt="content">
+            <h3 class="tracking-widest text-orange-600 text-xs font-medium title-font">ELECTRIC
+              <h2 class="text-lg text-gray-100 font-medium title-font mb-4">Porsche Mission E</h2>
+              <p class="leading-relaxed text-base text-white">Instant torque, silent acceleration and a design that
+                turns heads wherever it goes.</p>
+          </div>
+        </div>
+
+        <div class="xl:w-1/4 md:w-1/2 p-4 ">
+          <div class="bg-gray-900 p-6 border-1 border-gray-600   backdrop-blur-sm hover:-translate-y-1 hover:border-orange-500
+                       transition-all duration-300 rounded-lg card1">
+            <img
+              class="h-40 rounded w-full object-cover object-center mb-6  transition-transform duration-800 hover:scale-105 hover:translate-y-1 "
+              src=".//images/car6.jpg" alt="content">
+            <h3 class="tracking-widest text-orange-600 text-xs font-medium title-font">CROSSOVER</h3>
+            <h2 class="text-lg text-gray-100 font-medium title-font mb-4">Mission E Cross Turismo</h2>
+            <p class="leading-relaxed text-base text-gray-200">Versatile, powerful and ready for every journey — from
+              city streets to long road trips.</p>
+          </div>
+        </div>
+        <div class="xl:w-1/4 md:w-1/2 p-4">
+          <div class="bg-gray-900 p-6  border-1 border-gray-600  backdrop-blur-sm hover:-translate-y-1 hover:border-red-500
+                       transition-all duration-300 rounded-lg card1">
+            <img
+              class="h-40 rounded w-full object-cover object-center mb-6  transition-transform duration-800 hover:scale-105 hover:translate-y-1 "
+              src=".//images/car6.avif" alt="content">
+            <h3 class="tracking-widest text-orange-600 text-xs font-medium title-font">PERFORMANCE</h3>
+            <h2 class="text-lg text-gray-100 font-medium title-font mb-4">Track Edition</h2>
+            <p class="leading-relaxed text-base text-gray-200">Built for the thrill-seeker who wants razor sharp
+              handling and power__ready for every journey .</p>
+          </div>
+        </div>
+        <div class="xl:w-1/4 md:w-1/2 p-4">
+          <div class="bg-gray-900 p-6 rounded-lg  backdrop-blur-sm hover:-translate-y-1 hover:border-red-500
+                       transition-all duration-300 card1">
+            <img
+              class="h-40 rounded w-full object-cover object-center mb-6  transition-transform duration-800 hover:scale-105 hover:translate-y-1 "
+              src=".//images/car4.webp" alt="content">
+            <h3 class="tracking-widest text-orange-600 text-xs font-medium title-font">URBAN NOVA</h3>
+            <h2 class="text-lg text-gray-100 font-meidium title-font mb-4">Urban Nova</h2>
+            <p class="leading-relaxed text-base text-gray-200">Compact, smart and efficient — perfect for everyday
+              commutes and weekend escapes.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+  <!-- car image section -->
+  <div class="car-image" id="Feature">
+ <img src="./image.png" class=" transition-transform duration-800 hover:scale-105 hover:translate-y-1  ">
+ </div>
+
+  <!-- contact section -->
+
+  <section class="bg-black text-gray-400 py-20  contact" id="Contact">
+    <div class="max-w-5xl mx-auto px-4 ">
+
+      <!-- Heading -->
+      <div class="text-center w-full mb-12">
+        <h1 class="text-3xl sm:text-4xl font-bold mb-4 text-white">
+          Get In Touch With Drive-Nova
+        </h1>
+        <p class="w-full  text-base text-gray-500 leading-relaxed">
+          Have questions, ideas or just want to explore more options? Share your details
+          and our team will get back to you with the best match for your driving style.
+        </p>
+      </div>
+
+      <!-- Form -->
+      <div class="max-w-4xl mx-auto">
+        <div class="flex flex-col md:flex-row gap-4 items-center justify-center">
+
+          <!-- Full Name -->
+          <div class="w-full md:flex-1">
+            <label class="block text-sm text-gray-400 mb-1">Full Name</label>
+            <input type="text" placeholder="Enter your name" class="w-full bg-gray-900/50 rounded border border-gray-700
+            focus:border-orange-500 focus:bg-black focus:ring-2 focus:ring-orange-900
+            text-gray-100 py-2.5 px-3 outline-none transition">
+          </div>
+
+          <!-- Email -->
+          <div class="w-full md:flex-1">
+            <label class="block text-sm text-gray-400 mb-1">Email</label>
+            <input type="email" placeholder="Enter your email" class="w-full bg-gray-900/50 rounded border border-gray-700
+            focus:border-orange-500 focus:bg-black focus:ring-2 focus:ring-orange-900
+            text-gray-100 py-2.5 px-3 outline-none transition hover:bg-black">
+          </div>
+
+          <!-- Button -->
+          <button class="mt-4 md:mt-6 px-8 py-2.5 bg-orange-600 text-white font-bold
+          rounded-full hover:bg-gray-700 transition
+          shadow-[0_0_20px_rgba(255,0,0,0.6)] btn">
+            SEND
+          </button>
+
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- footer secton -->
+
+  <footer class="bg-black text-gray-400 border-t border-gray-800 ">
+    <!-- MAIN FOOTER -->
+    <div class="max-w-7xl mx-auto  px-4 py-20 flex flex-col md:flex-row gap-12 footer">
+
+      <!-- LOGO -->
+      <div class="md:w-1/3 w-full text-center md:text-left">
+        <a class="flex items-center justify-center md:justify-start text-white font-bold text-xl">
+          <div class="w-20 h-10 bg-black rounded-full flex items-center justify-center">
+            <img src="./images/car.png" alt="">
+          </div>
+          <span class="ml-3">Drive-Nova</span>
+        </a>
+        <p class="mt-4 text-sm text-gray-500 max-w-sm mx-auto md:mx-0">
+          Explore the future of driving with electric <br> performance, intelligent design and a <br> seamless digital
+          experience.
+        </p>
+      </div>
+
+      <!-- LINKS -->
+      <div class="md:w-2/3 w-full grid grid-cols-2 sm:grid-cols-2 lg:grid-cols-4 gap-8 text-center md:text-left">
+
+        <div>
+          <h2 class="text-white font-bold text-sm uppercase mb-4">Models</h2>
+          <ul class="space-y-2">
+            <li><a class="hover:text-orange-600 cursor-pointer">Nova X</a></li>
+            <li><a class="hover:text-orange-600 cursor-pointer">Mission E</a></li>
+            <li><a class="hover:text-orange-600 cursor-pointer">Track Edition</a></li>
+            <li><a class="hover:text-orange-600 cursor-pointer">Urban Nova</a></li>
+          </ul>
+        </div>
+
+        <div>
+          <h2 class="text-white font-bold text-sm uppercase mb-4">Company</h2>
+          <ul class="space-y-2">
+            <li><a class="hover:text-orange-600 cursor-pointer">Careers</a></li>
+            <li><a class="hover:text-orange-600 cursor-pointer">About</a></li>
+            <li><a class="hover:text-orange-600 cursor-pointer">Press</a></li>
+            <li><a class="hover:text-orange-600 cursor-pointer">Investors</a></li>
+          </ul>
+        </div>
+
+        <div>
+          <h2 class="text-white font-bold text-sm uppercase mb-4">Support</h2>
+          <ul class="space-y-2">
+            <li><a class="hover:text-orange-600 cursor-pointer">Help Center</a></li>
+            <li><a class="hover:text-orange-600 cursor-pointer">Contact</a></li>
+            <li><a class="hover:text-orange-600 cursor-pointer">Test Drive</a></li>
+            <li><a class="hover:text-orange-600 cursor-pointer">FAQs</a></li>
+          </ul>
+        </div>
+
+        <div>
+          <h2 class="text-white font-bold text-sm uppercase mb-4">Legal</h2>
+          <ul class="space-y-2">
+            <li><a class="hover:text-orange-600 cursor-pointer">Terms</a></li>
+            <li><a class="hover:text-orange-600 cursor-pointer">Privacy</a></li>
+            <li><a class="hover:text-orange-600 cursor-pointer">Cookies</a></li>
+            <li><a class="hover:text-orange-600 cursor-pointer">Licenses</a></li>
+          </ul>
+        </div>
+
+      </div>
+    </div>
+
+    <!-- BOTTOM BAR -->
+    <div class="border-t border-gray-800 bg-[#050505]">
+      <div class="max-w-7xl mx-auto px-4 py-4 flex flex-col sm:flex-row items-center">
+        <p class="text-sm text-gray-500 text-center sm:text-left">
+          © 2025 DRIVE-NOVA — All rights reserved.
+        </p>
+
+        <div class="flex space-x-4 mt-3 sm:mt-0 sm:ml-auto">
+          <a class="hover:text-orange-600"><svg fill="currentColor" class="w-5 h-5" viewBox="0 0 24 24">
+              <path d="M18 2h-3a5 5 0 00-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 011-1h3z" />
+            </svg></a>
+          <a class="hover:text-orange-600"><svg fill="currentColor" class="w-5 h-5" viewBox="0 0 24 24">
+              <path
+                d="M23 3a10.9 10.9 0 01-3.14 1.53A4.48 4.48 0 0012 8v1A10.66 10.66 0 013 4s-4 9 5 13a11.64 11.64 0 01-7 2c9 5 20 0 20-11.5a4.5 4.5 0 00-.08-.83A7.72 7.72 0 0023 3z" />
+            </svg></a>
+          <a class="hover:text-orange-600"><svg fill="none" stroke="currentColor" stroke-width="2" class="w-5 h-5"
+              viewBox="0 0 24 24">
+              <rect width="20" height="20" x="2" y="2" rx="5" />
+              <path d="M16 11.37A4 4 0 1112.63 8 4 4 0 0116 11.37z" />
+            </svg></a>
+          <a class="hover:text-orange-600"><svg fill="currentColor" class="w-5 h-5" viewBox="0 0 24 24">
+              <path d="M16 8a6 6 0 016 6v7h-4v-7a2 2 0 00-2-2 2 2 0 00-2 2v7h-4v-7a6 6 0 016-6zM2 9h4v12H2z" />
+            </svg></a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+
+
+  
+
+
+
+
+
+  <script src="https://cdn.jsdelivr.net/npm/flowbite@4.0.1/dist/flowbite.min.js"></script>
+
+</body>
+
+</html>
